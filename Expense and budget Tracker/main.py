@@ -24,6 +24,8 @@ def menu():
               5. Total
               6. Export
               7. Chart
+              8. Set Budget
+              9. Budget Status
               0. Exit
         """)
         

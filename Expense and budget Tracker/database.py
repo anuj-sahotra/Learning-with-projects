@@ -1,4 +1,6 @@
 import sqlite3
+from pathlib import Path
+DB_PATH = Path(__file__).with_name("expenses.db")
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS categories(
@@ -21,7 +23,7 @@ CREATE TABLE IF NOT EXISTS budgets(
 );
 """
 if __name__ == "__main__":
-    con = sqlite3.connect("Expense and budget Tracker/expenses.db")
+    con = sqlite3.connect(DB_PATH)
     con.execute("PRAGMA foreign_keys = ON")
     con.executescript(SCHEMA)
     con.close()

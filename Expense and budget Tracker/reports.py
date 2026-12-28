@@ -23,6 +23,7 @@ def monthly_chart(totals):
     
     fig, ax = plt.subplots()  # blank page and drwaing area
     ax. bar(months, amounts)  # x = months , y = rupees
+    ax.set_title("Monthly Expenses")
     ax.set_xlabel("Month")
     ax.set_ylabel("Amount(₹)")
     fig.tight_layout()  # keep labels from being cut off
